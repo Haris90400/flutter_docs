@@ -49,3 +49,5 @@ android/app/google-services.json
 web/index.html
 
 lib/constants.dart
+config.bat
+node_modules
